@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Jami 👋
 
-<!--
-**jamilavin-cpu/jamilavin-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Analyst with experience in:
+- UAT Testing
+- Functional Testing
+- Regression Testing
+- SQL Data Validation
+- Test Case Creation
+- Defect Tracking
 
-Here are some ideas to get you started:
+## Tools & Technologies
+- Jira
+- SQL
+- Azure DevOps
+- Postman
+- Excel
+- SAP
+- Navision
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- E-commerce Testing Project
+- SQL Validation Project
+- API Testing Project
+- UAT Documentation Samples
+
+## Connect With Me
+- LinkedIn: [Your LinkedIn URL]
