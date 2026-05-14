@@ -9,12 +9,10 @@ QA Analyst with experience in:
 - Defect Tracking
 
 ## Tools & Technologies
-- Jira
 - SQL
 - Azure DevOps
 - Postman
 - Excel
-- SAP
 - Navision
 
 ## Featured Projects
@@ -24,4 +22,4 @@ QA Analyst with experience in:
 - UAT Documentation Samples
 
 ## Connect With Me
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: [(https://www.linkedin.com/in/jami-lavin/)]
